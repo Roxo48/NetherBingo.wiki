@@ -1,1 +1,1 @@
-If you would like to join the Discord this is the link - https://discord.gg/eBM9hG8f
+If you would like to join the Discord to Elements of the Avatar, this is the link - https://discord.gg/eBM9hG8f
